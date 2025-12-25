@@ -1,20 +1,13 @@
-Folder structures often evolve without planning, resulting in clutter, inconsistency, and maintenance overhead. FolderFlow introduces a declarative and automated approach to folder management.
+FolderFlow simplifies the task of organizing media files (images and videos) by:
+1. **Filtering files by extension**  
+2. **Moving them into destination folders**  
+3. **Preserving the source folder structure**  
+4. **Optionally creating a regroup folder with links to all moved files** :contentReference[oaicite:3]{index=3}
 
-Instead of manually creating directories for every project, users define folder logic once and reuse it across workflows.
+This is useful for:
+- Sorting large media collections
+- Preparing structured datasets for tools and workflows
+- Centralizing assets for media projects
+- Organizing backups or photo/video imports
 
-# Design Principles
-
-## Declarative Structure
-FolderFlow describes *what* a folder structure should look like, not *how* to create it.
-
-## Predictable Automation
-All operations are deterministic and safe to re-run.
-
-## Scalable Organization
-FolderFlow scales from small projects to large, multi-team repositories.
-
-# Core Benefits
-- Consistent directory layouts
-- Reduced setup time
-- Easier onboarding
-- Cleaner repositories
+FolderFlow is efficient, fast, and works on any system supported by Go. :contentReference[oaicite:4]{index=4}
