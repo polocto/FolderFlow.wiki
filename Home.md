@@ -1,34 +1,21 @@
 # FolderFlow
 
-FolderFlow is a tool for defining, generating, and maintaining consistent folder structures through reusable templates and automated flows.
+FolderFlow is a **command-line tool written in Go** that helps you **filter, move, and organize image and video files** from a source directory into structured destination folders — *while preserving folder hierarchy*.  
+It can also create a central **regroup folder** containing symlinks or hard links to moved files for quick access. :contentReference[oaicite:1]{index=1}
 
-It helps individuals and teams eliminate repetitive setup tasks, enforce directory standards, and keep projects organized as they grow.
+## Main Features
+- Customizable file extension filters
+- Preserves original directory structure when moving files
+- Supports multiple destination folders
+- Optional regroup folder with symlinks/hard links
+- Dry-run mode to preview operations without changing files :contentReference[oaicite:2]{index=2}
 
-## Why FolderFlow
-- Reduces manual folder creation
-- Enforces consistent structure
-- Automates cleanup and validation
-- Scales across projects and teams
-
-## Who It’s For
-- Developers
-- Designers
-- Researchers
-- Content creators
-- Teams managing multiple projects
-
-## Get Started
+## Quick Links
 - [[Introduction]]
 - [[Installation]]
-- [[Quick Start]]
-
-## Learn FolderFlow
-- [[Core Concepts]]
+- [[Usage]]
 - [[Configuration]]
-- [[Templates and Flows]]
-- [[CLI Reference]]
-
-## Help & Community
+- [[Command Reference]]
 - [[Examples]]
 - [[Troubleshooting]]
 - [[Contributing]]
